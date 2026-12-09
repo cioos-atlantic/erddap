@@ -83,7 +83,7 @@ Drop upcast, Keep downcast only.</att>
         <att name="sourceUrl">(local files)</att>
         <att name="standard_name_vocabulary">CF Standard Name Table v70</att>
         <att name="start_time">null</att>
-        <att name="subsetVariables">time, latitude, longitude</att>
+        <att name="subsetVariables">flag</att>
         <att name="summary">Newfoundland and Labrador Region MCT (Marine Conservation Targets) Program Conductivity, Temperature, Depth (CTD) Vertical Profiles</att>
         <att name="units">null</att>
     </addAttributes>
